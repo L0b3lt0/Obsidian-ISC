@@ -51,12 +51,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2026-12-10.md",
+                "file": "Robustamiento de Integrity/Cosas por ver.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-12-10"
+              "title": "Cosas por ver"
             }
           }
         ],
@@ -122,8 +122,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 262.5,
-    "collapsed": true
+    "width": 262.5
   },
   "right": {
     "id": "d45b3b0367f66ba3",
@@ -242,8 +241,10 @@
   },
   "active": "710c52e1de85718f",
   "lastOpenFiles": [
-    "2026-12-03.md",
     "2026-12-10.md",
+    "Robustamiento de Integrity/Cosas por ver.md",
+    "Robustamiento de Integrity",
+    "2026-12-03.md",
     "auditoria del tmr - nuestro modulo.md",
     "Libreando/anottation epub.md",
     "file:C:/Users/roberto.mera/Downloads/Result - 1 2026-11-25 12-06-01.md",
@@ -268,7 +269,6 @@
     "dokumen.pub_designing-data-intensive-applications-the-big-ideas-behind-reliable-scalable-and-maintainable-systems-2-w-2813915 2.epub",
     "dokumen.pub_designing-data-intensive-applications-the-big-ideas-behind-reliable-scalable-and-maintainable-systems-2-w-2813915 1.epub",
     "dokumen.pub_designing-data-intensive-applications-the-big-ideas-behind-reliable-scalable-and-maintainable-systems-2-w-2813915.epub",
-    "Libreando",
     "prueba/nota de prueba.md",
     "aohdjadjaodpo.md"
   ]
