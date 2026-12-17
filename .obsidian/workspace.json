@@ -122,7 +122,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 262.5
+    "width": 262.5,
+    "collapsed": true
   },
   "right": {
     "id": "d45b3b0367f66ba3",
@@ -239,7 +240,7 @@
       "obsidian-excalidraw-plugin:Nuevo Bosquejo": false
     }
   },
-  "active": "e1e0a9c3e64ab428",
+  "active": "710c52e1de85718f",
   "lastOpenFiles": [
     "Dailys",
     "Robustamiento de Integrity/Cosas por ver.md",
