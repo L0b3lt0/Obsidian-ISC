@@ -25,42 +25,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "modulo-permisos/CONTEXTO_PROYECTO_TMR.md",
+                "file": "DevOps/Curso de JSMastery DevOps.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "CONTEXTO_PROYECTO_TMR"
-            }
-          },
-          {
-            "id": "f16c5e554b8e4253",
-            "type": "leaf",
-            "state": {
-              "type": "pdf-annotator",
-              "state": {
-                "file": "Libreando/anottation epub.md"
-              },
-              "icon": "lucide-file",
-              "title": "anottation epub"
-            }
-          },
-          {
-            "id": "710c52e1de85718f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Dailys/2026-12-17.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "2026-12-17"
+              "title": "Curso de JSMastery DevOps"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -240,19 +214,22 @@
       "obsidian-excalidraw-plugin:Nuevo Bosquejo": false
     }
   },
-  "active": "710c52e1de85718f",
+  "active": "2cd9cddebf3a757d",
   "lastOpenFiles": [
+    "modulo-permisos/CONTEXTO_PROYECTO_TMR.md",
+    "Libreando/anottation epub.md",
+    "DevOps/Curso de JSMastery DevOps.md",
+    "Pasted image 20261218114004.png",
+    "Dailys/2026-12-17.md",
+    "DevOps",
     "Dailys",
     "Robustamiento de Integrity/Cosas por ver.md",
-    "Dailys/2026-12-17.md",
     "Dailys/2026-12-10.md",
     "Robustamiento de Integrity",
     "Dailys/2026-12-03.md",
     "auditoria del tmr - nuestro modulo.md",
-    "Libreando/anottation epub.md",
     "file:C:/Users/roberto.mera/Downloads/Result - 1 2026-11-25 12-06-01.md",
     "terminar curso de react.md",
-    "modulo-permisos/CONTEXTO_PROYECTO_TMR.md",
     "Pasted image 20261106103500.png",
     "Pasted image 20261106103522.png",
     "Pasted image 20261106103530.png",
@@ -270,8 +247,6 @@
     "A2 MERA ROBERTO.pdf",
     "Libreando/dokumen.pub_designing-data-intensive-applications-the-big-ideas-behind-reliable-scalable-and-maintainable-systems-2-w-2813915 1.epub",
     "dokumen.pub_designing-data-intensive-applications-the-big-ideas-behind-reliable-scalable-and-maintainable-systems-2-w-2813915 2.epub",
-    "dokumen.pub_designing-data-intensive-applications-the-big-ideas-behind-reliable-scalable-and-maintainable-systems-2-w-2813915 1.epub",
-    "dokumen.pub_designing-data-intensive-applications-the-big-ideas-behind-reliable-scalable-and-maintainable-systems-2-w-2813915.epub",
     "prueba/nota de prueba.md",
     "aohdjadjaodpo.md"
   ]
