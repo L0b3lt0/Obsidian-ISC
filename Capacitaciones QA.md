@@ -44,7 +44,9 @@ todo comienza con la historia de usuario
 	- excel
 	- doc
 ## Gestion de Defectos
-
+- Abierto
+- Asignado
+- Corregido
 
 ### Pruebas de regresion
 se prueba que algo nuevo no dañe algo viejo
