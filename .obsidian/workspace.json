@@ -37,14 +37,14 @@
             "id": "48f2ff536a6a6408",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "split-diff-view",
               "state": {
-                "file": "Capacitaciones QA.md",
-                "mode": "source",
-                "source": false
+                "aFile": ".obsidian/plugins/obsidian-git/data.json",
+                "bFile": ".obsidian/plugins/obsidian-git/data.json",
+                "aRef": ""
               },
-              "icon": "lucide-file",
-              "title": "Capacitaciones QA"
+              "icon": "diff",
+              "title": "Diff: data.json  (Working Tree)"
             }
           }
         ],
@@ -239,8 +239,8 @@
   },
   "active": "48f2ff536a6a6408",
   "lastOpenFiles": [
-    "Desarrollo + QA/Capacitaciones Michelle.md",
     "Capacitaciones QA.md",
+    "Desarrollo + QA/Capacitaciones Michelle.md",
     "DevOps/Curso de JSMastery DevOps.md",
     "Desarrollo + QA",
     "modulo-permisos/CONTEXTO_PROYECTO_TMR.md",
