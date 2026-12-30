@@ -3,4 +3,5 @@ Que deberia de tener un desarrollo?
 - criterio
 - responsable
 - prioridad/fecha
-- 
+
+## Que sera una capacitacion???
